@@ -1,4 +1,4 @@
-"""Legacy entries router: SQL queries and business calculations live inline (S06 refactor target)."""
+"""Legacy entries router: SQL queries and business logic live inline (S06 refactor target)."""
 
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy import func, select
